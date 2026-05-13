@@ -84,21 +84,21 @@ world-happiness-eda/
 
 ---
 
-## 💡 Key Insights
-
-- **Finland** ranked as the happiest country in both 2018 and 2019
-- **GDP per Capita** and **Social Support** have the strongest correlation with happiness scores
-- **Generosity** and **Perceptions of Corruption** have the weakest correlation with happiness
-- The distribution of happiness scores shows most countries score between **4.5 and 6.5**
-- Nordic countries consistently dominate the top 10 happiest countries
-
----
-
 ## 🚀 How to Reproduce
 
 1. Download the dataset from Kaggle (link above)
 2. Open `world_happiness_eda.ipynb` in Jupyter Notebook
 3. Run all cells in order
 4. All visualisations and the cleaned CSV will be saved automatically
+
+---
+
+## 💡 Key Insights
+
+- Finland is ranked as the happiest country in both 2018 and 2019
+- GDP per Capita and Social Support have the strongest correlation with happiness scores
+- Generosity and Perceptions of Corruption have the weakest correlation with happiness
+- The distribution of happiness scores shows most countries score between 4.5 and 6.5
+- Nordic countries consistently dominate the top 10 happiest countries
 
 ---
